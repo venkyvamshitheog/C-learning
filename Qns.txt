@@ -1,0 +1,297 @@
+Yesss! ❤️ Let's make you good at C programming through actual coding practice.
+
+I've arranged these programs from **beginner → intermediate → advanced**, topicwise. Don't just read them—write the code yourself and test it.
+
+# **C programming practice sheet**
+
+# **Level 1 – Beginner**
+
+Start here
+
+*Basic input, output, variables and operators*
+
+1. Print "Hello World".
+2. Print your name, age and college.
+3. Add two numbers.
+4. Subtract two numbers.
+5. Multiply two numbers.
+6. Divide two numbers.
+7. Find the remainder of two numbers.
+8. Swap two numbers using a third variable.
+9. Swap two numbers without a third variable.
+10. Calculate the area and perimeter of a rectangle.
+11. Calculate the area of a circle.
+12. Convert Celsius to Fahrenheit.
+13. Calculate simple interest.
+14. Find the average of five numbers.
+15. Convert days into years, weeks and days.
+
+# **Level 2 – Decision making**
+
+Easy
+
+*if, else, nested if, switch*
+
+16. Check whether a number is positive, negative or zero.
+17. Check whether a number is even or odd.
+18. Find the largest of two numbers.
+19. Find the largest of three numbers.
+20. Check whether a year is a leap year.
+21. Check whether a person is eligible to vote.
+22. Check whether a character is a vowel or consonant.
+23. Check whether a character is uppercase, lowercase, digit or special character.
+24. Create a calculator using switch.
+25. Calculate grades based on marks.
+26. Check whether three sides form a valid triangle.
+27. Identify the type of triangle.
+
+# **Level 3 – Loops**
+
+Practice carefully
+
+*for, while, do-while, break, continue*
+
+28. Print numbers from 1 to 100.
+29. Print even numbers from 1 to 100.
+30. Print odd numbers from 1 to 100.
+31. Find the sum of first N natural numbers.
+32. Print the multiplication table of a number.
+33. Find the factorial of a number.
+34. Count the digits of a number.
+35. Find the sum of digits of a number.
+36. Reverse a number.
+37. Check whether a number is a palindrome.
+38. Check whether a number is prime.
+39. Print all prime numbers within a given range.
+40. Print the Fibonacci series.
+41. Check whether a number is an Armstrong number.
+42. Find the GCD and LCM of two numbers.
+
+# **Level 4 – Pattern printing**
+
+Important for logic building
+
+43\. Print a square star pattern.
+
+```plaintext
+*****
+*****
+*****
+*****
+*****
+```
+
+44\. Print a right-angled triangle.
+
+```plaintext
+*
+**
+***
+****
+*****
+```
+
+45\. Print an inverted triangle.
+
+```plaintext
+*****
+****
+***
+**
+*
+```
+
+46\. Print a pyramid.
+
+```plaintext
+    *
+   ***
+  *****
+ *******
+```
+
+47\. Print a number triangle.
+
+```plaintext
+1
+12
+123
+1234
+```
+
+48\. Print Floyd's triangle.
+
+```plaintext
+1
+2 3
+4 5 6
+7 8 9 10
+```
+
+# **Level 5 – Arrays**
+
+Intermediate
+
+49. Read and print 10 array elements.
+50. Find the sum of all array elements.
+51. Find the average of array elements.
+52. Find the largest element in an array.
+53. Find the smallest element in an array.
+54. Reverse an array.
+55. Search for an element using linear search.
+56. Sort an array in ascending order.
+57. Sort an array in descending order.
+58. Count even and odd elements in an array.
+59. Find duplicate elements in an array.
+60. Add two matrices.
+61. Multiply two matrices.
+62. Find the transpose of a matrix.
+
+# **Level 6 – Strings**
+
+Intermediate
+
+63. Find the length of a string without using `strlen()`.
+64. Reverse a string.
+65. Check whether a string is a palindrome.
+66. Count vowels and consonants.
+67. Count words in a sentence.
+68. Convert lowercase letters to uppercase.
+69. Copy one string into another without `strcpy()`.
+70. Compare two strings without `strcmp()`.
+71. Concatenate two strings without `strcat()`.
+72. Count the frequency of each character.
+
+# **Level 7 – Functions & Recursion**
+
+Intermediate
+
+73. Add two numbers using a function.
+74. Find the maximum of three numbers using a function.
+75. Find factorial using a function.
+76. Check prime number using a function.
+77. Swap two numbers using functions.
+78. Find factorial using recursion.
+79. Generate Fibonacci series using recursion.
+80. Find the sum of digits using recursion.
+81. Find the power of a number using recursion.
+82. Find GCD using recursion.
+
+# **Level 8 – Pointers**
+
+Challenging
+
+83. Print the address of a variable using a pointer.
+84. Access a variable's value using a pointer.
+85. Swap two numbers using pointers.
+86. Find the sum of two numbers using pointers.
+87. Traverse an array using pointers.
+88. Find the length of a string using pointers.
+89. Use a pointer to pointer to access a variable.
+90. Pass an array to a function using pointers.
+
+# **Level 9 – Structures & Unions**
+
+Advanced beginner
+
+91. Store and display one student's details using a structure.
+92. Store details of five students using an array of structures.
+93. Find the student with the highest marks.
+94. Create a structure for employee details.
+95. Demonstrate nested structures.
+96. Demonstrate the difference between structure and union.
+97. Create an enum for days of the week.
+
+# **Level 10 – Memory & File Handling**
+
+Advanced
+
+98. Allocate memory using `malloc()`.
+99. Allocate memory using `calloc()`.
+100. Resize memory using `realloc()`.
+101. Release memory using `free()`.
+102. Create and write data into a file.
+103. Read data from a file.
+104. Append data to an existing file.
+105. Count characters in a file.
+106. Copy contents from one file to another.
+
+## **Level 11 – Mini projects**
+
+These combine multiple concepts, which is where your real programming skills develop.
+
+[Front-End Developer](https://images.openai.com/static-rsc-4/ml15mayh0VBGfMghbA5tmw3XRJNkTKaCCZGjsZ28-2jpbttbx2iGtZrqRHGZXcIf1y39s97eKAvjzp1G1AjuGBn8Hg9VIpOgHDsuPRkZibkBa7tihnRtEflfSo0WTT2r5DNtbN16ZWgFqrqIMZxt6_m0wEJjpmCM0DTX3qgkeS0?purpose=inline)
+
+**107. Calculator**
+
+Use switch, functions and operators.
+
+[GitHub - AveyBD/student-management-system: Student Management System written in C programming language. Daffodil International University , Spring 2017 m Data Structure lab Project](https://images.openai.com/static-rsc-4/OvGc-xUcJ_6ZyU_oWVyDv9IFf923rvc362EZpAXZ1QGHkiP29e1RG-Ww9NC8sWsld_M6vlLvyBE8bCXKLAyBji0wYUILZPzoctYmKpRc_lPvWNs_KT3hh-RDFfGhDgJCaqhaeGcgnr0NqlCnFnVV8m8mlu_LVCXdt3tLQOhm_rg?purpose=inline)
+
+**108. Student management system**
+
+Use structures, arrays and functions.
+
+[Complete Assembly LCD, Motherboard, and Bezel: Hyosung 5400SE ATM  – Miele Manufacturing](https://images.openai.com/static-rsc-4/0SEzYsuH9zYJ0sgfpD3cL1LhCI7fTncv_Z540gbJ1icNXLmz16xViBuv205_w0ClSYC4fthBrY3QENxgz2Chd_FS9OBGQgyjgzRm5bGfcf3hybWvlGxjJ95vf4dUgpp9D5Gy10qxOPE2XsvcQFU_HhJqkegTYQkpxiCqtth-keA?purpose=inline)
+
+**109. ATM simulation**
+
+Use conditions, loops and functions.
+
+[Interactive AI Trivia Quiz: Testing Knowledge with Adaptive Difficulty | AI Builders Hub](https://images.openai.com/static-rsc-4/EqRbhGE8bfy8MAqSwh3EmxitYGGYzr1Ri8jM8CFOctmSa0I5kjCMCP5U_vvKjXHGlHgxBx2bifsvrt1lCxWayQjiVPjJAAr3ynVBZmCqY2OHT5jLawIU1n2QxyRtcqTlgXD9jY22NaeX7Enx6vc_3nJUHrXIuiyLDKHoHH7P0xs?purpose=inline)
+
+**110. Quiz game**
+
+Use arrays, strings and conditions.
+
+[School Library Management System for $50 - SEOClerks](https://images.openai.com/static-rsc-4/NPv65nTkyE8dgCBbOiDRJtPVKCDTGGjooFJVYS_wgA_SQ-vIwY6M08BYuydDfyRhI6h2OwrCY5tRx5YxLYCRjM9-5rWIPpzDYxi5Jm-llcD-u1zE4t-zTsd2r2HtQPHMMKC11FtxICdt-bLJMKNvzWlOIQofLU5AEAuI8KLtryw?purpose=inline)
+
+**111. Library management system**
+
+Use structures and file handling.
+
+## **How I want you to practise**
+
+| Day   | Practice      |
+| ----- | ------------- |
+| 1–2   | Level 1       |
+| 3–4   | Level 2       |
+| 5–7   | Level 3       |
+| 8     | Level 4       |
+| 9–11  | Level 5       |
+| 12–13 | Level 6       |
+| 14–15 | Level 7       |
+| 16–18 | Level 8       |
+| 19–20 | Level 9       |
+| 21–22 | Level 10      |
+| 23–25 | Mini projects |
+
+These are suggested study days, not deadlines. Take longer whenever needed.
+
+**Free practice resources:**
+
+- [W3Schools C Exercises](https://www.w3schools.com/c/c_exercises.php?utm_source=chatgpt.com)
+- [PYnative – 820+ C exercises](https://pynative.com/c-programming-exercises/?utm_source=chatgpt.com)
+- [182 topicwise C programs](https://www.procoding.org/cprograms?utm_source=chatgpt.com)
+
+## **Let's start together! ❤️**
+
+I suggest you solve these first five without looking at solutions.
+
+**Your first 5 challenges**
+
+0/5 done
+
+1\. Print Hello World
+
+2\. Take two numbers and print their sum
+
+3\. Swap two numbers using a third variable
+
+4\. Find the area of a circle
+
+5\. Convert Celsius to Fahrenheit
+
+Give me the next 5 challenges
+
+You can also send me your C code after each program. I'll check it, point out mistakes and help you improve without immediately giving away the answer. 😊
