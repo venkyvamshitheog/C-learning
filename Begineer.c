@@ -92,7 +92,7 @@ int main()
 }
 
 //7.Find the remainder of two numbers.
-/* #include<stdio.h>
+#include<stdio.h>
 int main()
 {
     int a,b;
@@ -109,7 +109,7 @@ int main()
     printf("The remainder of a & b is %.2lf",rem);
     return 0;
 }
- */
+
 //8.Swap two numbers using a third variable.
 #include<stdio.h>
 int main()
